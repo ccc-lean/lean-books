@@ -100,10 +100,11 @@ cell 的執行根目錄會自動偵測（`--root` 可指定，或設 `LEANAI_ROO
 
 ```bash
 # colabkernel、colabapp 已由 rupm 建置並裝到 ~/.local/bin
-# 開啟某個 notebook（瀏覽器開 http://localhost:8502），路徑直接寫絕對路徑
+# 最方便：--file 給「目錄」→ 瀏覽器列出所有 notebook，點選即開啟
+colabapp --port 8502 --file /path/to/lean-books/book/sicp-lean/notebook
+
+# 或直接開某個檔案（絕對、相對路徑都可以）
 colabapp --port 8502 --file /path/to/lean-books/book/sicp-lean/notebook/1.1-elements.ipynb
-colabapp --port 8502 --file /path/to/lean-books/book/basic/notebook/02-types.ipynb
-colabapp --port 8502 --file /path/to/lean-books/book/math/notebook/09-groups.ipynb
 ```
 
 - cell ▶ 單獨執行；▶▶ 重啟 kernel 後依序全部執行
