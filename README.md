@@ -58,30 +58,18 @@ rupm install lean:leanai --bin leanrepl,colabkernel,colabapp
 # 也可以重複 --bin：rupm install lean:leanai --bin leanrepl --bin colabkernel --bin colabapp
 ```
 
-## ③ 把書籍掛到 leanai 的 doc/book/ 下
+## ③ 執行程式：到處都能用
 
-書中指令都以 `doc/book/<書名>/...` 為路徑。rupm 下載的 leanai 原始碼在
-`~/.rupm/lean-src/leanai-<commit>`，把書掛進它的 `doc/book/` 下
-（用符號連結或複製都可以）：
-
-```bash
-LEANAI=$(ls -d ~/.rupm/lean-src/leanai-* | tail -n 1)   # leanai 原始碼目錄
-mkdir -p "$LEANAI/doc/book"
-ln -s /path/to/lean-books/book/basic     "$LEANAI/doc/book/basic"
-ln -s /path/to/lean-books/book/math      "$LEANAI/doc/book/math"
-ln -s /path/to/lean-books/book/sicp-lean "$LEANAI/doc/book/sicp-lean"
-```
-
-## ④ 執行程式：三種學習環境
+`rupm install … --bin` 把執行檔裝到 `~/.local/bin`（在 PATH 裡），
+**任何目錄都能直接用**，書籍不需要掛載或複製到任何地方：
 
 ```bash
-LEANAI=$(ls -d ~/.rupm/lean-src/leanai-* | tail -n 1)
-cd "$LEANAI"
-
-# ① 終端機 REPL（快速試算，逐行輸入；rupm 已裝到 ~/.local/bin）
+# ① 終端機 REPL（快速試算，逐行輸入）
 leanrepl
 
 # ② 執行某章的完整程式檔（輸出直接印在終端機）
+LEANAI=$(ls -d ~/.rupm/lean-src/leanai-* | tail -n 1)   # leanai 原始碼目錄
+cd "$LEANAI"
 lake env lean doc/book/sicp-lean/code/1.1-elements.lean
 lake env lean doc/book/basic/code/03-functions.lean
 lake env lean doc/book/math/code/01-curry-howard.lean
@@ -94,27 +82,26 @@ done
 
 `#eval` 會把結果印出來——**每一段程式都建議真的跑一次**。
 
-## ⑤ 檢視與執行 ipynb（Colab 式 notebook）
+## ④ 檢視與執行 ipynb（Colab 式 notebook）
 
 每章都有對應的 `.ipynb`：markdown 說明 cell + 可執行的 Lean code cell，
 用 leanai 內建的 colab 環境開啟（改完 cell 立刻 ▶ 執行、
-`def`/`theorem` 狀態跨 cell 保留）：
+`def`/`theorem` 狀態跨 cell 保留）。colabapp **在任何目錄都能跑**：
+cell 的執行根目錄會自動偵測（`--root` 可指定，或設 `LEANAI_ROOT`；
+預設用 `~/.rupm/lean-src/` 裡最新的 leanai 原始碼）：
 
 ```bash
-LEANAI=$(ls -d ~/.rupm/lean-src/leanai-* | tail -n 1)
-cd "$LEANAI"
-
 # colabkernel、colabapp 已由 rupm 建置並裝到 ~/.local/bin
-# 開啟某個 notebook（瀏覽器開 http://localhost:8502）
-colabapp --port 8502 --file doc/book/sicp-lean/notebook/1.1-elements.ipynb
-colabapp --port 8502 --file doc/book/basic/notebook/02-types.ipynb
-colabapp --port 8502 --file doc/book/math/notebook/09-groups.ipynb
+# 開啟某個 notebook（瀏覽器開 http://localhost:8502），路徑直接寫絕對路徑
+colabapp --port 8502 --file /path/to/lean-books/book/sicp-lean/notebook/1.1-elements.ipynb
+colabapp --port 8502 --file /path/to/lean-books/book/basic/notebook/02-types.ipynb
+colabapp --port 8502 --file /path/to/lean-books/book/math/notebook/09-groups.ipynb
 ```
 
 - cell ▶ 單獨執行；▶▶ 重啟 kernel 後依序全部執行
 - notebook 內容與該章 `.md`／`.lean` 對應，三者可任選、可混用
 
-## ⑥ 驗證（維護者）
+## ⑤ 驗證（維護者）
 
 所有書籍程式都經過實際執行驗證；改動後可批次重跑：
 
