@@ -1,6 +1,6 @@
 # 第十二章：終章——生態與實戰
 
-> **執行本章完整程式**：`lake env lean doc/book/code/12-next.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/12-next.lean`
 > （本章匯入 leanai 的 Tensor、Ct，需先 `lake build Tensor Ct`）
 
 - **前一章**：[11-proofs.md](11-proofs.md)

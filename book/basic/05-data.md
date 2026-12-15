@@ -1,6 +1,6 @@
 # 第五章：內建資料結構
 
-> **執行本章完整程式**：`lake env lean doc/book/code/05-data.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/05-data.lean`
 
 - **前一章**：[04-recursion.md](04-recursion.md)
 - **本章程式**：[code/05-data.lean](code/05-data.lean)

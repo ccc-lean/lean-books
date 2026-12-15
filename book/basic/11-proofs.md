@@ -1,6 +1,6 @@
 # 第十一章：證明入門
 
-> **執行本章完整程式**：`lake env lean doc/book/code/11-proofs.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/11-proofs.lean`
 
 - **前一章**：[10-io.md](10-io.md)
 - **本章程式**：[code/11-proofs.lean](code/11-proofs.lean)

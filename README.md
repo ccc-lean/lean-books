@@ -67,17 +67,25 @@ rupm install lean:leanai --bin leanrepl,colabkernel,colabapp
 # ① 終端機 REPL（快速試算，逐行輸入）
 leanrepl
 
-# ② 執行某章的完整程式檔（輸出直接印在終端機）
-LEANAI=$(ls -d ~/.rupm/lean-src/leanai-* | tail -n 1)   # leanai 原始碼目錄
-cd "$LEANAI"
-lake env lean doc/book/sicp-lean/code/1.1-elements.lean
-lake env lean doc/book/basic/code/03-functions.lean
-lake env lean doc/book/math/code/01-curry-howard.lean
+# ② 執行某章的完整程式檔（輸出直接印在終端機；在 lean-books 根目錄執行）
+cd /path/to/lean-books
+lake env lean book/sicp-lean/code/1.1-elements.lean
+lake env lean book/basic/code/03-functions.lean
+lake env lean book/math/code/01-curry-howard.lean
 
 # 批次執行一本書的全部程式碼
-for f in doc/book/sicp-lean/code/*.lean; do
+for f in book/sicp-lean/code/*.lean; do
   echo "=== $f ==="; lake env lean "$f" 2>&1
 done
+```
+
+例外：basic 的第 12 章 import 了 leanai 的程式庫（`Tensor`、`Ct`），
+要先在 leanai 原始碼目錄建置，再從那裡以絕對路徑執行：
+
+```bash
+LEANAI=$(ls -d ~/.rupm/lean-src/leanai-* | tail -n 1)
+(cd "$LEANAI" && lake build Tensor Ct && \
+  lake env lean /path/to/lean-books/book/basic/code/12-next.lean)
 ```
 
 `#eval` 會把結果印出來——**每一段程式都建議真的跑一次**。
@@ -106,10 +114,9 @@ colabapp --port 8502 --file /path/to/lean-books/book/math/notebook/09-groups.ipy
 所有書籍程式都經過實際執行驗證；改動後可批次重跑：
 
 ```bash
-LEANAI=$(ls -d ~/.rupm/lean-src/leanai-* | tail -n 1)
-cd "$LEANAI"
+cd /path/to/lean-books
 for b in basic math sicp-lean; do
-  for f in doc/book/$b/code/*.lean; do
+  for f in book/$b/code/*.lean; do
     lake env lean "$f" || echo "FAIL: $f"
   done
 done

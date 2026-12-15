@@ -1,6 +1,6 @@
 # 第八章：次序與古典邏輯
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/08-orders-classical.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/08-orders-classical.lean`
 > **notebook**：[notebook/08-orders-classical.ipynb](notebook/08-orders-classical.ipynb)
 
 用歸納型別定義 $\le$ ，證明它的重要性質；再引入排中律，

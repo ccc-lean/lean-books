@@ -14,11 +14,11 @@
 .lake/build/bin/leanrepl
 
 # ② 執行程式檔（在 leanai 根目錄下）
-lake env lean doc/book/math/code/01-curry-howard.lean
+lake env lean book/math/code/01-curry-howard.lean
 
 # ③ notebook：瀏覽器 Colab 式環境
 lake build colabkernel colabapp
-lake exe colabapp --port 8502 --file doc/book/math/notebook/01-curry-howard.ipynb
+colabapp --port 8502 --file book/math/notebook/01-curry-howard.ipynb
 ```
 
 ## 目錄

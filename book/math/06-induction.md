@@ -1,6 +1,6 @@
 # 第六章：數學歸納法——從皮亞諾公理開始
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/06-induction.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/06-induction.lean`
 > **notebook**：[notebook/06-induction.ipynb](notebook/06-induction.ipynb)
 
 自然數 $\mathbb{N}$ 就是歸納型別：

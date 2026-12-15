@@ -1,6 +1,6 @@
 # 第二章：型別系統
 
-> **執行本章完整程式**：`lake env lean doc/book/code/02-types.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/02-types.lean`
 > （第 1 章用 REPL、第 2 章起改用可執行的 `.lean` 檔——每個 `#eval`/`#check`
 > 都會把結果印在終端機上，對照閱讀即可）
 

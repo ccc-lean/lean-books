@@ -1,6 +1,6 @@
 # 第一章：科里–霍華對應——命題即型別、證明即程式
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/01-curry-howard.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/01-curry-howard.lean`
 > **notebook**：[notebook/01-curry-howard.ipynb](notebook/01-curry-howard.ipynb)
 
 1930 年代有兩條平行發展的線：數學家 Heyting 與 Brouwer 發展**直覺主義邏輯**，

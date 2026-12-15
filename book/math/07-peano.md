@@ -1,6 +1,6 @@
 # 第七章：在 Lean 裡重建自然數——皮亞諾公理變成型別
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/07-peano.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/07-peano.lean`
 > **notebook**：[notebook/07-peano.ipynb](notebook/07-peano.ipynb)
 
 不用內建的 `Nat`，從零定義一個 `MyNat`，把皮亞諾公理逐條「變成型別」，

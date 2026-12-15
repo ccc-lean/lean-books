@@ -1,6 +1,6 @@
 # 第八章：型別類別
 
-> **執行本章完整程式**：`lake env lean doc/book/code/08-classes.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/08-classes.lean`
 
 - **前一章**：[07-custom-types.md](07-custom-types.md)
 - **本章程式**：[code/08-classes.lean](code/08-classes.lean)

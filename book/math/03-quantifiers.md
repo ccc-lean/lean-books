@@ -1,6 +1,6 @@
 # 第三章：量詞——相依型別就是邏輯
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/03-quantifiers.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/03-quantifiers.lean`
 > **notebook**：[notebook/03-quantifiers.ipynb](notebook/03-quantifiers.ipynb)
 
 $\forall$ 與 $\exists$ 在 Lean 裡分別是**相依函數型別**（Pi type）與

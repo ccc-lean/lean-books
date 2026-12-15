@@ -1,6 +1,6 @@
 # 第七章：自訂型別——structure 與 inductive
 
-> **執行本章完整程式**：`lake env lean doc/book/code/07-custom-types.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/07-custom-types.lean`
 
 - **前一章**：[06-do.md](06-do.md)
 - **本章程式**：[code/07-custom-types.lean](code/07-custom-types.lean)

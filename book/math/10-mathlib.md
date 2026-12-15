@@ -1,6 +1,6 @@
 # 第十章：走向 Mathlib——從自製到社群（終章）
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/10-mathlib.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/10-mathlib.lean`
 > **notebook**：[notebook/10-mathlib.ipynb](notebook/10-mathlib.ipynb)
 
 本書自製的 `MyNat`、`MyGroup` 在 Mathlib 裡都有工業級版本。

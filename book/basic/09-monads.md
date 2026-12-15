@@ -1,6 +1,6 @@
 # 第九章：Monad——do 記法的本質
 
-> **執行本章完整程式**：`lake env lean doc/book/code/09-monads.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/09-monads.lean`
 
 - **前一章**：[08-classes.md](08-classes.md)
 - **本章程式**：[code/09-monads.lean](code/09-monads.lean)

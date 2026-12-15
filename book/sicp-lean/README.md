@@ -11,7 +11,7 @@ Programs*，中譯《電腦程式的構造和解釋》，MIT 6.001 的教科書�
 > **所有程式碼**：[code/](code/) 下每節一支，`lake env lean` 直接執行
 > **notebook**：[notebook/](notebook/) 每節一個 `.ipynb`，
 > 可用 [leanai](https://github.com/) 專案檢視：
-> `lake exe colabapp --port 8502 --file doc/book/sicp-lean/notebook/1.1-elements.ipynb`
+> `colabapp --port 8502 --file book/sicp-lean/notebook/1.1-elements.ipynb`
 
 ## 三種學習環境
 
@@ -20,11 +20,11 @@ Programs*，中譯《電腦程式的構造和解釋》，MIT 6.001 的教科書�
 .lake/build/bin/leanrepl
 
 # ② 執行程式檔（在 leanai 根目錄下）
-lake env lean doc/book/sicp-lean/code/1.1-elements.lean
+lake env lean book/sicp-lean/code/1.1-elements.lean
 
 # ③ notebook：瀏覽器 Colab 式環境（leanai 專案檢視）
 lake build colabkernel colabapp
-lake exe colabapp --port 8502 --file doc/book/sicp-lean/notebook/1.1-elements.ipynb
+colabapp --port 8502 --file book/sicp-lean/notebook/1.1-elements.ipynb
 ```
 
 ## 目錄

@@ -1,6 +1,6 @@
 # 第四章：模式匹配與遞迴
 
-> **執行本章完整程式**：`lake env lean doc/book/code/04-recursion.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/04-recursion.lean`
 
 - **前一章**：[03-functions.md](03-functions.md)
 - **本章程式**：[code/04-recursion.lean](code/04-recursion.lean)

@@ -1,6 +1,6 @@
 # 第二章：邏輯連接詞——自己動手定義一遍
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/02-connectives.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/02-connectives.lean`
 > **notebook**：[notebook/02-connectives.ipynb](notebook/02-connectives.ipynb)
 
 Lean 的 `And`、`Or`、`True`、`False` 都是普通的歸納型別。

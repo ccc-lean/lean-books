@@ -1,6 +1,6 @@
 # 第四章：相等型別 Eq——替換原理與傳送
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/04-equality.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/04-equality.lean`
 > **notebook**：[notebook/04-equality.ipynb](notebook/04-equality.ipynb)
 
 $a = b$ 在 Lean 裡是歸納型別，只有一個建構子 `Eq.refl : a = a`。

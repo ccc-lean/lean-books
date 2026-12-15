@@ -9,7 +9,7 @@
 | 章 | 形式 | 讀法 |
 |---|---|---|
 | 第 1 章 | [01-cli.md](01-cli.md) | 用交談式 REPL `leanrepl` 逐行輸入 |
-| 第 2–12 章 | 本目錄下各 `.md` + [code/](code/) 對應 `.lean` | 讀 md，然後執行 `lake env lean doc/book/code/NN-xxx.lean` 看完整輸出 |
+| 第 2–12 章 | 本目錄下各 `.md` + [code/](code/) 對應 `.lean` | 讀 md，然後執行 `lake env lean book/basic/code/NN-xxx.lean` 看完整輸出 |
 | 每章皆有 | [notebook/](notebook/) 對應 `.ipynb` | 瀏覽器 notebook：逐 cell 執行、狀態跨 cell 保留 |
 
 **三種學習環境**（可任選、可混用——同一份範例三處都有）：
@@ -20,11 +20,11 @@ lake build leanrepl
 .lake/build/bin/leanrepl
 
 # ② 第 2 章起：直接執行程式檔（在 leanai 根目錄下）
-lake env lean doc/book/code/02-types.lean
+lake env lean book/basic/code/02-types.lean
 
 # ③ notebook：瀏覽器中的 Colab 式環境（每章一個 .ipynb）
 lake build colabkernel colabapp
-lake exe colabapp --port 8502 --file doc/book/notebook/02-types.ipynb
+colabapp --port 8502 --file book/basic/notebook/02-types.ipynb
 ```
 
 notebook 模式的賣點：**改完 cell 立刻 ▶ 執行**、輸出顯示在 cell 下方、
@@ -73,7 +73,7 @@ code/
 
 ```bash
 lake build Tensor Ct   # 第 12 章需要
-for f in doc/book/code/*.lean; do echo "=== $f ==="; lake env lean "$f" 2>&1; done
+for f in book/basic/code/*.lean; do echo "=== $f ==="; lake env lean "$f" 2>&1; done
 ```
 
 ## notebook 環境
@@ -85,7 +85,7 @@ markdown 說明 cell + 可執行的 Lean code cell，內容與該章 `.md`／`.l
 ```bash
 sh web/framework/tls/build.sh   # 僅首次（需要 cargo）
 lake build colabkernel colabapp
-lake exe colabapp --port 8502 --file doc/book/notebook/02-types.ipynb
+colabapp --port 8502 --file book/basic/notebook/02-types.ipynb
 # 瀏覽器開 http://localhost:8502
 ```
 

@@ -1,6 +1,6 @@
 # 第五章：戰術模式——證明也是程式設計
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/05-tactics.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/05-tactics.lean`
 > **notebook**：[notebook/05-tactics.ipynb](notebook/05-tactics.ipynb)
 
 前四章都直接寫證明項（term mode）。Lean 還有**戰術模式**（tactic mode）：

@@ -1,6 +1,6 @@
 # 第九章：抽象結構——群論當作「帶證明的程式介面」
 
-> **執行本章完整程式**：`lake env lean doc/book/math/code/09-groups.lean`
+> **執行本章完整程式**：`lake env lean book/math/code/09-groups.lean`
 > **notebook**：[notebook/09-groups.ipynb](notebook/09-groups.ipynb)
 
 structure 就是「介面 + 公理」：定義一個 monoid / group，

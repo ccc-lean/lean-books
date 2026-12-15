@@ -1,6 +1,6 @@
 # 第三章：函數
 
-> **執行本章完整程式**：`lake env lean doc/book/code/03-functions.lean`
+> **執行本章完整程式**：`lake env lean book/basic/code/03-functions.lean`
 
 - **前一章**：[02-types.md](02-types.md)
 - **本章程式**：[code/03-functions.lean](code/03-functions.lean)
