@@ -17,8 +17,8 @@
 lake env lean doc/book/math/code/01-curry-howard.lean
 
 # ③ notebook：瀏覽器 Colab 式環境
-lake build colabkernel colabdemo
-lake exe colabdemo --port 8502 --file doc/book/math/notebook/01-curry-howard.ipynb
+lake build colabkernel colabapp
+lake exe colabapp --port 8502 --file doc/book/math/notebook/01-curry-howard.ipynb
 ```
 
 ## 目錄

@@ -23,8 +23,8 @@ lake build leanrepl
 lake env lean doc/book/code/02-types.lean
 
 # ③ notebook：瀏覽器中的 Colab 式環境（每章一個 .ipynb）
-lake build colabkernel colabdemo
-lake exe colabdemo --port 8502 --file doc/book/notebook/02-types.ipynb
+lake build colabkernel colabapp
+lake exe colabapp --port 8502 --file doc/book/notebook/02-types.ipynb
 ```
 
 notebook 模式的賣點：**改完 cell 立刻 ▶ 執行**、輸出顯示在 cell 下方、
@@ -84,8 +84,8 @@ markdown 說明 cell + 可執行的 Lean code cell，內容與該章 `.md`／`.l
 
 ```bash
 sh web/framework/tls/build.sh   # 僅首次（需要 cargo）
-lake build colabkernel colabdemo
-lake exe colabdemo --port 8502 --file doc/book/notebook/02-types.ipynb
+lake build colabkernel colabapp
+lake exe colabapp --port 8502 --file doc/book/notebook/02-types.ipynb
 # 瀏覽器開 http://localhost:8502
 ```
 
